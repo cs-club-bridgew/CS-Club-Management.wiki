@@ -10,4 +10,4 @@ For editing invoices, please see [Editing Invoices]()
 
 For approving invoices, please see [Approving Invoices]()
 
-For customizing how your invoices look, please see [Customizing Invoices)[]
+For customizing how your invoices look, please see [Customizing Invoices]()
